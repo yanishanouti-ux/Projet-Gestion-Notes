@@ -1,0 +1,17 @@
+Répartition des tâches - Projet Gestion des Notes
+
+Hanouti Yanis :
+- Création de la classe Etudiant
+- Lecture du fichier CSV
+- Calcul des moyennes
+- Tests du programme
+
+Saada Lounes :
+- Création de la classe Sauvegarde
+- Génération du fichier resultats.csv
+- Vérification des résultats
+
+Travail commun :
+- Classe Main
+- Tri des étudiants
+- Mise en ligne sur GitHub
